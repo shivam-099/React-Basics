@@ -8,7 +8,7 @@ const Log = () => {
         <div className="h-screen flex items-center justify-center">
             <div className="px-24 py-16 flex flex-col gap-6 text-center bg-[#087ea4] rounded">
                 <h1 className="text-2xl font-semibold text-white">Please Login</h1>
-                <a className="text-white font-semibold border-2 rounded-full px-5 py-2 hover:bg-white hover:text-[#087ea4]" href="">Login</a>
+                <a className="hover:text-white font-semibold border-2 rounded-full px-5 py-2 bg-white hover:bg-[#087ea4] text-[#087ea4]" href="">Login</a>
             </div>
         </div>
     )
